@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/masthead.svg" alt="TAKOYAKI — Student Developer / 個人開発者" width="100%" />
+<img src="assets/masthead.png" alt="たこやき — Student Developer / 個人開発者" width="100%" />
 
 </div>
 
