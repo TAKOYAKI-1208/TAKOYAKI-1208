@@ -1,61 +1,52 @@
 <div align="center">
 
-<img src="assets/masthead.png" alt="TAKOYAKI" width="100%" />
+# TAKOYAKI
+
+**Student Developer · 個人開発者**
+
+[![Website](https://img.shields.io/badge/Website-171717?style=flat-square&logo=googlechrome&logoColor=white)](https://takoyaki1208.f5.si/)
+[![X](https://img.shields.io/badge/X-171717?style=flat-square&logo=x&logoColor=white)](https://x.com/1208_TAKOYAKI)
+[![Qiita](https://img.shields.io/badge/Qiita-171717?style=flat-square&logo=qiita&logoColor=white)](https://qiita.com/takoyaki_1208)
+[![GitHub](https://img.shields.io/badge/GitHub-171717?style=flat-square&logo=github&logoColor=white)](https://github.com/TAKOYAKI-1208)
 
 </div>
 
-<div align="center">
+## About
 
-[Website](https://takoyaki1208.f5.si/) &nbsp;·&nbsp; [X](https://x.com/1208_TAKOYAKI) &nbsp;·&nbsp; [Qiita](https://qiita.com/takoyaki_1208) &nbsp;·&nbsp; [GitHub](https://github.com/TAKOYAKI-1208)
+Web上で動く便利ツールやゲーム関連のプログラムを作っています。個人開発・個人サイト運営・Qiitaでの執筆が中心で、最近はAIを使った効率的な開発（Vibe Coding）にも取り組んでいます。
 
-</div>
+**興味 / Interests** — 生成AI · レースシミュレーター · ガジェット
 
-```
-About
+## Skills
 
-  Web上で動く便利ツールやゲーム関連のプログラムを作っています。
-  個人開発・個人サイト運営・Qiitaでの執筆が中心で、最近はAIを
-  使った効率的な開発（Vibe Coding）にも取り組んでいます。
+![HTML](https://img.shields.io/badge/HTML-171717?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-171717?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-171717?style=flat-square&logo=php&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-171717?style=flat-square&logo=csharp&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-171717?style=flat-square&logo=unity&logoColor=white)
+![Git](https://img.shields.io/badge/Git-171717?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-171717?style=flat-square&logo=github&logoColor=white)
 
-  Interests
-    生成AI / レースシミュレーター / ガジェット
-```
+## Projects
 
-```
-Skills
+- **青空文庫テキストチェッカー** <sub>Aozora Bunko Text Checker</sub>  
+  青空文庫形式のテキストをブラウザ内だけで検査する単一HTMLツール。  
+  [Demo](https://takoyaki1208.f5.si/aozora.html) · [Repository](https://github.com/TAKOYAKI-1208/aozora-checker)
 
-  Languages   HTML / CSS / JavaScript / PHP / JSON / C#
-  Tools       Unity / Git / GitHub
-```
+- **太陽系** <sub>Solar System</sub>  
+  NASA JPL Horizons のデータで惑星の位置を表示するツール。  
+  [Demo](https://takoyaki1208.f5.si/solar-system.html) · [Repository](https://github.com/TAKOYAKI-1208/solar-system)
 
-```
-Projects
+- **Webチャット** <sub>Web Chat</sub>  
+  PHP・JavaScript・JSON で作ったWebチャット。  
+  [Demo](https://takoyaki1208.f5.si/chat.html)
 
-  青空文庫テキストチェッカー  Aozora Bunko Text Checker
-    ブラウザ内だけで検査する単一HTMLツール
-    HTML / CSS / JavaScript
-    Demo https://takoyaki1208.f5.si/aozora.html
-    Repository https://github.com/TAKOYAKI-1208/aozora-checker
+- **IGAGURI**  
+  いがぐりを投げて的に当てるだけのゲーム。  
+  [Demo](https://takoyaki-1208.github.io/IGAGURI/) · [Repository](https://github.com/TAKOYAKI-1208/IGAGURI)
 
-  太陽系  Solar System
-    NASA JPL Horizons のデータで惑星位置を表示するツール
-    JavaScript / PHP
-    Demo https://takoyaki1208.f5.si/solar-system.html
-    Repository https://github.com/TAKOYAKI-1208/solar-system
-
-  Webチャット  Web Chat
-    PHP・JavaScript・JSON で作ったWebチャット
-    PHP / JavaScript / JSON
-    Demo https://takoyaki1208.f5.si/chat.html
-
-  IGAGURI
-    いがぐりを投げて的に当てるだけのゲーム
-    HTML
-    Demo https://takoyaki-1208.github.io/IGAGURI/
-    Repository https://github.com/TAKOYAKI-1208/IGAGURI
-```
-
-**GitHub Stats**
+## GitHub Stats
 
 <div align="center">
 
