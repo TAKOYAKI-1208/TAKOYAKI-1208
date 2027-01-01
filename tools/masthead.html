@@ -5,23 +5,13 @@
 <title>masthead</title>
 <!--
   Source for assets/masthead.png (rendered by tools/build_assets.py).
-  Minimal MS-DOS text-mode look: IBM VGA 8x16 + DotGothic16, neon green
-  on black. No glow, no bars, no fake commands - just the DOS image.
-
-  Fonts (tools/fonts/):
-    - Web437_IBM_VGA_8x16.woff : "IBM VGA 8x16" from The Ultimate Oldschool
-      PC Font Pack (c) VileR / int10h.org - CC BY-SA 4.0
-    - DotGothic16-Regular.ttf  : Japanese pixel font - SIL OFL 1.1
+  Just the name: TAKOYAKI in the IBM VGA 8x16 font (The Ultimate Oldschool
+  PC Font Pack (c) VileR / int10h.org - CC BY-SA 4.0), black on white.
 -->
 <style>
   @font-face {
     font-family: "DOS VGA";
     src: url("fonts/Web437_IBM_VGA_8x16.woff") format("woff");
-    font-display: block;
-  }
-  @font-face {
-    font-family: "DotGothic16";
-    src: url("fonts/DotGothic16-Regular.ttf") format("truetype");
     font-display: block;
   }
 
@@ -30,65 +20,34 @@
 
   body {
     width: 1200px;
-    height: 260px;
-    background: #0a0a0a;
-    font-family: "DotGothic16", monospace;
+    height: 220px;
+    background: #ffffff;
     font-synthesis: none;
   }
 
   .screen {
     display: flex;
-    flex-direction: column;
+    align-items: center;
     justify-content: center;
     width: 100%;
     height: 100%;
-    padding: 0 84px;
   }
 
   .name {
     margin: 0;
     font-family: "DOS VGA", monospace;
     font-weight: 400;
-    font-size: 48px;
-    line-height: 48px;
-    color: #39ff14;
+    /* 128px = 8x the 16px VGA cell, so the bitmap glyphs stay pixel-crisp */
+    font-size: 128px;
+    line-height: 128px;
+    color: #171717;
     text-shadow: none;
-  }
-
-  /* Double rule - the classic CP437 text-mode separator */
-  .rule {
-    margin: 18px 0 22px;
-    font-family: "DOS VGA", monospace;
-    font-weight: 400;
-    font-size: 24px;
-    line-height: 24px;
-    color: rgba(57, 255, 20, 0.66);
-    white-space: nowrap;
-    overflow: hidden;
-    user-select: none;
-  }
-
-  .role {
-    margin: 0 0 10px;
-    font-size: 22px;
-    line-height: 24px;
-    color: rgba(57, 255, 20, 0.92);
-  }
-
-  .meta {
-    margin: 0;
-    font-size: 15px;
-    line-height: 16px;
-    color: rgba(57, 255, 20, 0.62);
   }
 </style>
 </head>
 <body>
   <div class="screen">
     <h1 class="name">TAKOYAKI</h1>
-    <div class="rule">════════════════════════════════════════════════════════════════════════════════════════</div>
-    <p class="role">Student Developer / 個人開発者</p>
-    <p class="meta">@takoyaki_1208 · takoyaki1208.f5.si</p>
   </div>
 </body>
 </html>

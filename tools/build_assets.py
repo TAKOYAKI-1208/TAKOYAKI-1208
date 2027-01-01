@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Render the profile masthead (assets/masthead.png) from tools/masthead.html.
 
-The masthead is a minimal MS-DOS text-mode screen (IBM VGA font, neon
-green on black). Edit tools/masthead.html, then run from the repository root:
+The masthead is the TAKOYAKI name in the IBM VGA 8x16 DOS font, black on
+white. Edit tools/masthead.html, then run from the repository root:
 
     python tools/build_assets.py
 
@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "tools" / "masthead.html"
 OUT = ROOT / "assets" / "masthead.png"
 
-WIDTH, HEIGHT, SCALE = 1200, 260, 2
+WIDTH, HEIGHT, SCALE = 1200, 220, 2
 
 BROWSERS = (
     os.environ.get("CHROME_PATH"),

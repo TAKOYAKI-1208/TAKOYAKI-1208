@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/masthead.png" alt="TAKOYAKI — Student Developer / 個人開発者" width="100%" />
+<img src="assets/masthead.png" alt="TAKOYAKI" width="100%" />
 
 </div>
 
@@ -59,11 +59,11 @@ Projects
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TAKOYAKI-1208&theme=github_dark&bg_color=000000&title_color=39FF14&text_color=39FF14&icon_color=39FF14&border_color=39FF14" width="100%" alt="TAKOYAKI-1208's GitHub profile details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TAKOYAKI-1208&theme=github&bg_color=ffffff&title_color=171717&text_color=171717&icon_color=171717&border_color=eaeaea" width="100%" alt="TAKOYAKI-1208's GitHub profile details" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TAKOYAKI-1208&bg_color=000000&color=39FF14&line=39FF14&point=39FF14&area=true&area_color=39FF14&title_color=39FF14&hide_border=false" width="100%" alt="TAKOYAKI-1208's contribution graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=TAKOYAKI-1208&bg_color=ffffff&color=171717&line=171717&point=171717&area=true&area_color=eaeaea&title_color=171717&hide_border=false" width="100%" alt="TAKOYAKI-1208's contribution graph" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TAKOYAKI-1208&theme=github_dark&bg_color=000000&title_color=39FF14&text_color=39FF14&icon_color=39FF14&border_color=39FF14" height="140" alt="TAKOYAKI-1208's GitHub stats" />&nbsp;&nbsp;<img src="https://streak-stats.demolab.com?user=TAKOYAKI-1208&background=000000&border=39FF14&stroke=39FF14&ring=39FF14&fire=39FF14&currStreakNum=39FF14&currStreakLabel=39FF14&sideNums=39FF14&sideLabels=39FF14&dates=39FF14&locale=ja" height="140" alt="TAKOYAKI-1208's GitHub streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TAKOYAKI-1208&theme=github&bg_color=ffffff&title_color=171717&text_color=171717&icon_color=171717&border_color=eaeaea" height="140" alt="TAKOYAKI-1208's GitHub stats" />&nbsp;&nbsp;<img src="https://streak-stats.demolab.com?user=TAKOYAKI-1208&background=ffffff&border=eaeaea&stroke=171717&ring=171717&fire=171717&currStreakNum=171717&currStreakLabel=666666&sideNums=171717&sideLabels=666666&dates=666666&locale=ja" height="140" alt="TAKOYAKI-1208's GitHub streak" />
 
 </div>
 
