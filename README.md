@@ -33,7 +33,7 @@ I build handy web tools and game-related programs. I mainly work on personal pro
 - **太陽系** *Solar System*  
   NASA JPL Horizons のデータで惑星の位置を表示するツール。  
   *Displays the positions of the planets using NASA JPL Horizons data.*  
-  <sub>JavaScript</sub>　[Demo](https://takoyaki1208.f5.si/solar-system.html)
+  <sub>JavaScript / PHP</sub>　[Demo](https://takoyaki1208.f5.si/solar-system.html) · [Repository](https://github.com/TAKOYAKI-1208/solar-system)
 
 - **Webチャット** *Web Chat*  
   PHP・JavaScript・JSON で作ったWebチャット。  
