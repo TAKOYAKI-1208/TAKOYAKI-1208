@@ -5,12 +5,13 @@
 <title>masthead</title>
 <!--
   Source for assets/masthead.png (rendered by tools/build_assets.py).
-  MS-DOS style CRT screen in the site's neon-green cyber palette.
+  Minimal MS-DOS text-mode look: IBM VGA 8x16 + DotGothic16, neon green
+  on black. No glow, no bars, no fake commands - just the DOS image.
 
   Fonts (tools/fonts/):
     - Web437_IBM_VGA_8x16.woff : "IBM VGA 8x16" from The Ultimate Oldschool
-      PC Font Pack (c) VileR / int10h.org -- CC BY-SA 4.0
-    - DotGothic16-Regular.ttf  : Japanese pixel font -- SIL OFL 1.1
+      PC Font Pack (c) VileR / int10h.org - CC BY-SA 4.0
+    - DotGothic16-Regular.ttf  : Japanese pixel font - SIL OFL 1.1
 -->
 <style>
   @font-face {
@@ -29,150 +30,65 @@
 
   body {
     width: 1200px;
-    height: 320px;
-    background: #030503;
-    font-family: "DOS VGA", "DotGothic16", monospace;
+    height: 260px;
+    background: #0a0a0a;
+    font-family: "DotGothic16", monospace;
     font-synthesis: none;
-    font-weight: 400;
   }
 
   .screen {
-    position: relative;
     display: flex;
-    flex-direction: column;
-    width: 100%;
-    height: 100%;
-    border: 1px solid rgba(57, 255, 20, 0.3);
-  }
-
-  .bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex: none;
-    padding: 5px 12px;
-    background: #39FF14;
-    color: #061403;
-    font-size: 15px;
-    line-height: 16px;
-    white-space: nowrap;
-  }
-
-  .crt {
-    position: relative;
-    display: flex;
-    flex: 1 1 auto;
     flex-direction: column;
     justify-content: center;
-    min-height: 0;
-    padding: 12px 18px 10px;
+    width: 100%;
+    height: 100%;
+    padding: 0 84px;
   }
 
-  .term {
-    color: rgba(57, 255, 20, 0.65);
+  .name {
+    margin: 0;
+    font-family: "DOS VGA", monospace;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 48px;
+    color: #39ff14;
+    text-shadow: none;
   }
 
-  .cmd {
-    margin: 0 0 8px;
-    font-size: 15px;
-    line-height: 16px;
-  }
-
-  .cmd .path {
-    color: #39FF14;
-  }
-
-  .logo {
-    display: inline-block;
-    margin: 0 0 10px;
-    font-family: "DOS VGA", "DotGothic16", monospace;
-    color: #39FF14;
-    font-size: 20px;
-    line-height: 20px;
-    text-shadow: 0 0 12px rgba(57, 255, 20, 0.45);
+  /* Double rule - the classic CP437 text-mode separator */
+  .rule {
+    margin: 18px 0 22px;
+    font-family: "DOS VGA", monospace;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 24px;
+    color: rgba(57, 255, 20, 0.66);
+    white-space: nowrap;
+    overflow: hidden;
+    user-select: none;
   }
 
   .role {
-    margin: 0 0 6px;
-    color: #C6FFC0;
+    margin: 0 0 10px;
     font-size: 22px;
     line-height: 24px;
-    text-shadow: 0 0 8px rgba(57, 255, 20, 0.3);
+    color: rgba(57, 255, 20, 0.92);
   }
 
   .meta {
-    margin: 0 0 8px;
-    color: rgba(57, 255, 20, 0.55);
+    margin: 0;
     font-size: 15px;
     line-height: 16px;
-  }
-
-  .cursor {
-    color: #39FF14;
-    text-shadow: 0 0 10px rgba(57, 255, 20, 0.6);
-  }
-
-  .boot {
-    position: absolute;
-    top: 12px;
-    right: 18px;
-    margin: 0;
-    font-family: "DOS VGA", "DotGothic16", monospace;
-    color: rgba(57, 255, 20, 0.42);
-    font-size: 13px;
-    line-height: 13px;
-  }
-
-  .scanlines {
-    position: absolute;
-    inset: 0;
-    z-index: 5;
-    pointer-events: none;
-    background: repeating-linear-gradient(
-      180deg,
-      rgba(0, 0, 0, 0.22) 0px,
-      rgba(0, 0, 0, 0.22) 1px,
-      transparent 1px,
-      transparent 3px
-    );
+    color: rgba(57, 255, 20, 0.62);
   }
 </style>
 </head>
 <body>
   <div class="screen">
-    <header class="bar">
-      <span>▓▒░ TAKOYAKI.EXE</span>
-      <span>MS-DOS STYLE ▓ CYBER GREEN ▓ 2027</span>
-    </header>
-
-    <main class="crt">
-      <div class="term">
-        <p class="cmd"><span class="path">C:\TAKOYAKI></span> TYPE PROFILE.TXT</p>
-        <pre class="logo">████████╗ █████╗ ██╗  ██╗ ██████╗ ██╗   ██╗ █████╗ ██╗  ██╗██╗
-╚══██╔══╝██╔══██╗██║ ██╔╝██╔═══██╗╚██╗ ██╔╝██╔══██╗██║ ██╔╝██║
-   ██║   ███████║█████╔╝ ██║   ██║ ╚████╔╝ ███████║█████╔╝ ██║
-   ██║   ██╔══██║██╔═██╗ ██║   ██║  ╚██╔╝  ██╔══██║██╔═██╗ ██║
-   ██║   ██║  ██║██║  ██╗╚██████╔╝   ██║   ██║  ██║██║  ██╗██║
-   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝    ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝</pre>
-        <p class="role">Student Developer / 個人開発者</p>
-        <p class="meta">@takoyaki_1208 ─ takoyaki1208.f5.si ─ WEB TOOLS / GAMES / AI</p>
-        <p class="cmd"><span class="path">C:\TAKOYAKI></span><span class="cursor">█</span></p>
-      </div>
-
-      <pre class="boot">┌────────────────┐
-│ MEM  640K   OK │
-│ EXT  32M    OK │
-│ CRT  GLOW   ON │
-│ LANG JP/EN  OK │
-└────────────────┘</pre>
-    </main>
-
-    <footer class="bar">
-      <span>^A ABOUT   ^S SKILLS   ^P PROJECTS   ^G STATS</span>
-      <span>640K OK ─ ALL SYSTEMS GREEN</span>
-    </footer>
-
-    <div class="scanlines" aria-hidden="true"></div>
+    <h1 class="name">TAKOYAKI</h1>
+    <div class="rule">════════════════════════════════════════════════════════════════════════════════════════</div>
+    <p class="role">Student Developer / 個人開発者</p>
+    <p class="meta">@takoyaki_1208 · takoyaki1208.f5.si</p>
   </div>
 </body>
 </html>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/masthead.png" alt="たこやき — Student Developer / 個人開発者" width="100%" />
+<img src="assets/masthead.png" alt="TAKOYAKI — Student Developer / 個人開発者" width="100%" />
 
 </div>
 
@@ -10,42 +10,52 @@
 
 </div>
 
-## About
+```
+About
 
-Web上で動く便利ツールやゲーム関連のプログラムを作っています。個人開発・個人サイト運営・Qiitaでの執筆が中心で、最近はAIを使った効率的な開発（Vibe Coding）にも取り組んでいます。
+  Web上で動く便利ツールやゲーム関連のプログラムを作っています。
+  個人開発・個人サイト運営・Qiitaでの執筆が中心で、最近はAIを
+  使った効率的な開発（Vibe Coding）にも取り組んでいます。
 
-I build handy web tools and game-related programs. I mainly work on personal projects, run my own website, and write articles on Qiita. Lately I've been enjoying AI-assisted development ("vibe coding").
+  Interests
+    生成AI / レースシミュレーター / ガジェット
+```
 
-**Interests** — 生成AI / レースシミュレーター / ガジェット · Generative AI / racing simulators / gadgets
+```
+Skills
 
-## Skills
+  Languages   HTML / CSS / JavaScript / PHP / JSON / C#
+  Tools       Unity / Git / GitHub
+```
 
-**Languages** — HTML / CSS / JavaScript / PHP / JSON / C#  
-**Tools** — Unity / Git / GitHub
+```
+Projects
 
-## Projects
+  青空文庫テキストチェッカー  Aozora Bunko Text Checker
+    ブラウザ内だけで検査する単一HTMLツール
+    HTML / CSS / JavaScript
+    Demo https://takoyaki1208.f5.si/aozora.html
+    Repository https://github.com/TAKOYAKI-1208/aozora-checker
 
-- **青空文庫テキストチェッカー** *Aozora Bunko Text Checker*  
-  青空文庫形式のテキストをブラウザ内だけで検査する単一HTMLツール。  
-  *A single-HTML tool that checks Aozora Bunko formatted text entirely in the browser.*  
-  <sub>HTML / CSS / JavaScript</sub>　[Demo](https://takoyaki1208.f5.si/aozora.html) · [Repository](https://github.com/TAKOYAKI-1208/aozora-checker)
+  太陽系  Solar System
+    NASA JPL Horizons のデータで惑星位置を表示するツール
+    JavaScript / PHP
+    Demo https://takoyaki1208.f5.si/solar-system.html
+    Repository https://github.com/TAKOYAKI-1208/solar-system
 
-- **太陽系** *Solar System*  
-  NASA JPL Horizons のデータで惑星の位置を表示するツール。  
-  *Displays the positions of the planets using NASA JPL Horizons data.*  
-  <sub>JavaScript / PHP</sub>　[Demo](https://takoyaki1208.f5.si/solar-system.html) · [Repository](https://github.com/TAKOYAKI-1208/solar-system)
+  Webチャット  Web Chat
+    PHP・JavaScript・JSON で作ったWebチャット
+    PHP / JavaScript / JSON
+    Demo https://takoyaki1208.f5.si/chat.html
 
-- **Webチャット** *Web Chat*  
-  PHP・JavaScript・JSON で作ったWebチャット。  
-  *A web chat built with PHP, JavaScript, and JSON.*  
-  <sub>PHP / JavaScript / JSON</sub>　[Demo](https://takoyaki1208.f5.si/chat.html)
+  IGAGURI
+    いがぐりを投げて的に当てるだけのゲーム
+    HTML
+    Demo https://takoyaki-1208.github.io/IGAGURI/
+    Repository https://github.com/TAKOYAKI-1208/IGAGURI
+```
 
-- **IGAGURI**  
-  いがぐりを投げて的に当てるだけのゲーム。  
-  *A simple game where you throw chestnut burs at targets.*  
-  <sub>HTML</sub>　[Demo](https://takoyaki-1208.github.io/IGAGURI/) · [Repository](https://github.com/TAKOYAKI-1208/IGAGURI)
-
-## GitHub Stats
+**GitHub Stats**
 
 <div align="center">
 
