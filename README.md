@@ -55,7 +55,7 @@ I build handy web tools and game-related programs. I mainly work on personal pro
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=TAKOYAKI-1208&bg_color=000000&color=39FF14&line=39FF14&point=39FF14&area=true&area_color=39FF14&title_color=39FF14&hide_border=false" width="100%" alt="TAKOYAKI-1208's contribution graph" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TAKOYAKI-1208&theme=github_dark&bg_color=000000&title_color=39FF14&text_color=39FF14&icon_color=39FF14&border_color=39FF14" height="170" alt="TAKOYAKI-1208's GitHub stats" />&nbsp;&nbsp;<img src="https://streak-stats.demolab.com?user=TAKOYAKI-1208&background=000000&border=39FF14&stroke=39FF14&ring=39FF14&fire=39FF14&currStreakNum=39FF14&currStreakLabel=39FF14&sideNums=39FF14&sideLabels=39FF14&dates=39FF14&locale=ja" height="170" alt="TAKOYAKI-1208's GitHub streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TAKOYAKI-1208&theme=github_dark&bg_color=000000&title_color=39FF14&text_color=39FF14&icon_color=39FF14&border_color=39FF14" height="140" alt="TAKOYAKI-1208's GitHub stats" />&nbsp;&nbsp;<img src="https://streak-stats.demolab.com?user=TAKOYAKI-1208&background=000000&border=39FF14&stroke=39FF14&ring=39FF14&fire=39FF14&currStreakNum=39FF14&currStreakLabel=39FF14&sideNums=39FF14&sideLabels=39FF14&dates=39FF14&locale=ja" height="140" alt="TAKOYAKI-1208's GitHub streak" />
 
 </div>
 
