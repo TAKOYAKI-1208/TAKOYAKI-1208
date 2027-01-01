@@ -50,7 +50,7 @@ Web上で動く便利ツールやゲーム関連のプログラムを作って�
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TAKOYAKI-1208&bg_color=ffffff&color=171717&line=171717&point=171717&area=true&area_color=eaeaea&title_color=171717&hide_border=false" width="100%" alt="TAKOYAKI-1208's contribution graph" />
+<img src="https://github-readme-stats.vercel.app/api?username=TAKOYAKI-1208&show_icons=true&bg_color=ffffff&title_color=171717&text_color=171717&icon_color=171717&border_color=eaeaea&hide_border=false&hide=issues,prs" alt="TAKOYAKI-1208's GitHub stats" />
 
 </div>
 
