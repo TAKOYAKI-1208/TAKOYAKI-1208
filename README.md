@@ -1,53 +1,51 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="TAKOYAKI — Student Developer / 個人開発者" width="100%" />
+<img src="assets/masthead.svg" alt="TAKOYAKI — Student Developer / 個人開発者" width="100%" />
 
 </div>
 
 <div align="center">
 
-[![Website](assets/btn-website.svg)](https://takoyaki1208.f5.si/)
-[![X](assets/btn-x.svg)](https://x.com/1208_TAKOYAKI)
-[![Qiita](assets/btn-qiita.svg)](https://qiita.com/takoyaki_1208)
-[![GitHub](assets/btn-github.svg)](https://github.com/TAKOYAKI-1208)
+[Website](https://takoyaki1208.f5.si/) &nbsp;·&nbsp; [X](https://x.com/1208_TAKOYAKI) &nbsp;·&nbsp; [Qiita](https://qiita.com/takoyaki_1208) &nbsp;·&nbsp; [GitHub](https://github.com/TAKOYAKI-1208)
 
 </div>
 
-<img src="assets/section-about.svg" alt="01 // ABOUT — 自己紹介" width="100%" />
+## About
 
 Web上で動く便利ツールやゲーム関連のプログラムを作っています。個人開発・個人サイト運営・Qiitaでの執筆が中心で、最近はAIを使った効率的な開発（Vibe Coding）にも取り組んでいます。
 
 I build handy web tools and game-related programs. I mainly work on personal projects, run my own website, and write articles on Qiita. Lately I've been enjoying AI-assisted development ("vibe coding").
 
-**興味 / Interests:** 生成AI · レースシミュレーター · ガジェット — Generative AI · Racing simulators · Gadgets
+**Interests** — 生成AI / レースシミュレーター / ガジェット · Generative AI / racing simulators / gadgets
 
-<img src="assets/section-skills.svg" alt="02 // SKILLS — スキル" width="100%" />
+## Skills
 
-<img src="assets/skills.svg" alt="Skills: HTML5, CSS, JavaScript, PHP, JSON, C#, Unity, Git, GitHub" width="100%" />
+**Languages** — HTML / CSS / JavaScript / PHP / JSON / C#  
+**Tools** — Unity / Git / GitHub
 
-<img src="assets/section-projects.svg" alt="03 // PROJECTS — 制作物" width="100%" />
+## Projects
 
-- **[青空文庫テキストチェッカー](https://takoyaki1208.f5.si/aozora.html)** <sub>Aozora Bunko Text Checker</sub>  
+- **青空文庫テキストチェッカー** *Aozora Bunko Text Checker*  
   青空文庫形式のテキストをブラウザ内だけで検査する単一HTMLツール。  
   *A single-HTML tool that checks Aozora Bunko formatted text entirely in the browser.*  
-  `HTML` `CSS` `JavaScript` · [Repository](https://github.com/TAKOYAKI-1208/aozora-checker)
+  <sub>HTML / CSS / JavaScript</sub>　[Demo](https://takoyaki1208.f5.si/aozora.html) · [Repository](https://github.com/TAKOYAKI-1208/aozora-checker)
 
-- **[太陽系](https://takoyaki1208.f5.si/solar-system.html)** <sub>Solar System</sub>  
+- **太陽系** *Solar System*  
   NASA JPL Horizons のデータで惑星の位置を表示するツール。  
   *Displays the positions of the planets using NASA JPL Horizons data.*  
-  `JavaScript`
+  <sub>JavaScript</sub>　[Demo](https://takoyaki1208.f5.si/solar-system.html)
 
-- **[Webチャット](https://takoyaki1208.f5.si/chat.html)** <sub>Web Chat</sub>  
+- **Webチャット** *Web Chat*  
   PHP・JavaScript・JSON で作ったWebチャット。  
   *A web chat built with PHP, JavaScript, and JSON.*  
-  `PHP` `JavaScript` `JSON`
+  <sub>PHP / JavaScript / JSON</sub>　[Demo](https://takoyaki1208.f5.si/chat.html)
 
-- **[IGAGURI](https://takoyaki-1208.github.io/IGAGURI/)**  
+- **IGAGURI**  
   いがぐりを投げて的に当てるだけのゲーム。  
   *A simple game where you throw chestnut burs at targets.*  
-  `HTML` · [Repository](https://github.com/TAKOYAKI-1208/IGAGURI)
+  <sub>HTML</sub>　[Demo](https://takoyaki-1208.github.io/IGAGURI/) · [Repository](https://github.com/TAKOYAKI-1208/IGAGURI)
 
-<img src="assets/section-github-stats.svg" alt="04 // GITHUB STATS — 統計" width="100%" />
+## GitHub Stats
 
 <div align="center">
 
@@ -61,6 +59,6 @@ I build handy web tools and game-related programs. I mainly work on personal pro
 
 <div align="center">
 
-<sub><code>// END OF FILE</code> — 見に来てくれてありがとうございます / Thanks for visiting!</sub>
+<sub>Thanks for visiting — 見に来てくれてありがとうございます</sub>
 
 </div>
